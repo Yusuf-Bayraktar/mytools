@@ -2,13 +2,13 @@
 
 Günlük ve eğitim amaçlı hesaplamaları tarayıcıda, reklamsız ve sunucusuz yapan basit web araçları. Orijinali Python/Tkinter ile yazılmış masaüstü uygulamalarının statik web sürümüdür.
 
-🔗 **Canlı site:** [yusuf-bayraktar.github.io/mytools](https://yusuf-bayraktar.github.io/mytools/)
+**Canlı site:** [yusuf-bayraktar.github.io/mytools](https://yusuf-bayraktar.github.io/mytools/)
 
 ## Araçlar
 
 | Araç | Açıklama |
 |---|---|
-| 🌡️ [Termometre Dönüşümü](tools/temperature.html) | Celsius, Fahrenheit, Kelvin ve kullanıcı tanımlı ölçekler arasında sıcaklık dönüşümü yapar. |
+| [Termometre Dönüşümü](tools/temperature.html) | Celsius, Fahrenheit, Kelvin ve kullanıcı tanımlı ölçekler arasında sıcaklık dönüşümü yapar. |
 | ∑ [Ağırlıklı Not Ortalaması](tools/grade-average.html) | Ders saatlerine göre ağırlıklandırılmış not ortalaması hesaplar. |
 | ≈ [Denge Sıcaklığı](tools/equilibrium-temperature.html) | Farklı kütle, öz ısı ve başlangıç sıcaklığına sahip maddelerin karışımından oluşacak denge sıcaklığını hesaplar. |
 
